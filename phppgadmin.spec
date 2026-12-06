@@ -25,7 +25,7 @@ and even multiple servers.
 
 %prep
 %setup -q -n %{rname}-%{version}
-%patch0 -p0
+%patch 0 -p0
 
 # clean up CVS stuff
 for i in `find . -type d -name CVS` `find . -type f -name .cvs\*` `find . -type f -name .#\*`; do
